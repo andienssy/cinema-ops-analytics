@@ -51,6 +51,6 @@ docs/       index.html (dashboard), data.js, PRD, OKRs, metrics tree, experiment
 
 ## Author
 
-Andieni Dwi Syaputri, QA engineer moving toward business analysis and product. [LinkedIn](https://linkedin.com/in/andiensyaputri)
+Andien, QA engineer moving toward business analysis and product. [LinkedIn](https://linkedin.com/in/andiensyaputri)
 
 Released under the MIT License.
